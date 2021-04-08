@@ -37,6 +37,7 @@ Darice maakt gebruik van haar telefoon (Oppo Reno), iPad en een Macbook Pro.
 Ze gebruikt twee externe schermen met haar Macbook, dus niet op bed of op de bank.
 
 >"Van welke browsers maak je vooral gebruik?"
+
 Firefox is een van de browsers die ze dagelijks gebruikt. De rest van de browsers gebruikt ze om te testen voor haar werk.
 
 ## De Test
