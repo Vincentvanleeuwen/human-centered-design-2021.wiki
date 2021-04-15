@@ -4,16 +4,16 @@ Om er achter te komen wat Darice belangrijk vind heb ik drie concepten voor haar
 Het eerste concept is dat er ten alle tijden een equalizer aan de linker kant van het scherm gaat die aangeeft wat de volume van de video op dit moment is. Ook geef ik de letters een kleur wanneer deze wordt uitgesproken in real-time (soort karaoke idee).
 Daarnaast pas ik de letterdikte aan als een woord harder of zachter wordt uitgesproken.
 
-[Concept 1]()
+![Concept 1](https://github.com/Vincentvanleeuwen/human-centered-design-2021/blob/master/img/Web%201920%20%E2%80%93%207.jpg)
 
 Het tweede concept is dat iedere persoon een kleur toegewezen krijgt. De kleur is de achtergrond kleur van de ondertiteling wanneer deze persoon aan het woord is. Ook is er een equalizer aan de bovenkant van de ondertiteling toegevoegd om het geluid aan te geven. Daarnaast is er meer informatie over de achtergrond geluiden en wie de spreker is aan de rechtkant naast de ondertiteling.
 Ook zijn hier emoticons toegevoegd om een emotie te tonen wanneer er een gezicht uit beeld is.
 
-[Concept 2]()
+![Concept 2](https://github.com/Vincentvanleeuwen/human-centered-design-2021/blob/master/img/Web%201920%20%E2%80%93%204.jpg)
 
 Het laatste concept maakt ook gebruik van de emoticons van het vorige concept, maar laat woorden ook een voor een inspringen. Aan de linkerkant staat de naam van de spreker aangegeven.
 
-[Concept 3]()
+![Concept 3](https://github.com/Vincentvanleeuwen/human-centered-design-2021/blob/master/img/Web%201920%20%E2%80%93%2021.jpg)
 
 ## De Vragen
 
