@@ -17,7 +17,7 @@ Het laatste concept maakt ook gebruik van de emoticons van het vorige concept, m
 
 ## De Vragen
 
-# Concept 1
+### Concept 1
 
 - Vind je het verschil in de dikte van een lettertype groot genoeg voor het aanduiden van een luid woord?
 
@@ -25,13 +25,13 @@ Het laatste concept maakt ook gebruik van de emoticons van het vorige concept, m
 
 - Wat vind je van het cirkeltje om de audio aan te tonen?
 
-# Concept 2
+### Concept 2
 
 - Is het fijn om een kleur aan een persoon te koppelen?
 
 - Hoe bevallen de emojis in de tekst?
 
-# Concept 3
+### Concept 3
 
 - Vind je het fijner als woorden een voor een opkomen of dat de gehele zin er in een keer staat?
 
